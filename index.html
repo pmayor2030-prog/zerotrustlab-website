@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://fonts.gstatic.com; img-src 'self' data:; font-src 'self' https://fonts.gstatic.com;">
+    <meta name="description" content="ZeroTrust Lab - 금융회사를 위한 제로 트러스트 아키텍처 전문 연구소. 컨설팅, 시스템 구축, 운영 지원까지 원스톱 서비스 제공">
+    <meta name="keywords" content="제로트러스트, 금융보안, 보안컨설팅, IAM, ZTNA, 제로트러스트아키텍처">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="theme-color" content="#0a0e27">
+    <title>ZeroTrust Lab - 금융권 제로 트러스트 아키텍처 전문 연구소</title>
+
+    <!-- Resource Prioritization -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="20" cy="20" r="18" stroke="url(#gradient1)" stroke-width="2" />
+                    <path d="M20 8L20 32M12 20L28 20" stroke="url(#gradient1)" stroke-width="2"
+                        stroke-linecap="round" />
+                    <circle cx="20" cy="20" r="4" fill="url(#gradient1)" />
+                    <defs>
+                        <linearGradient id="gradient1" x1="0" y1="0" x2="40" y2="40">
+                            <stop offset="0%" stop-color="#667eea" />
+                            <stop offset="100%" stop-color="#764ba2" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span class="logo-text">ZeroTrust Lab</span>
+            </a>
+            <div class="lang-switcher">
+                <button class="lang-btn active" data-lang="ko">KR</button>
+                <button class="lang-btn" data-lang="en">EN</button>
+                <button class="lang-btn" data-lang="jp">JP</button>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link" data-i18n="nav_home">홈</a></li>
+                <li><a href="#about" class="nav-link" data-i18n="nav_about">회사소개</a></li>
+                <li><a href="#services" class="nav-link" data-i18n="nav_services">서비스</a></li>
+                <li><a href="#solutions" class="nav-link" data-i18n="nav_solutions">솔루션</a></li>
+                <li><a href="insights.html" class="nav-link" data-i18n="nav_insights">ZT Insights</a></li>
+                <li><a href="#process" class="nav-link" data-i18n="nav_process">프로세스</a></li>
+                <li><a href="#contact" class="nav-link" data-i18n="nav_contact">문의하기</a></li>
+            </ul>
+            <button class="mobile-menu-toggle" id="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="gradient-text" data-i18n="hero_badge">Never Trust, Always Verify</span>
+                    <br><span data-i18n="hero_title">금융권 제로 트러스트 아키텍처의 시작</span>
+                </h1>
+                <p class="hero-subtitle" data-i18n="hero_subtitle">
+                    금융회사를 위한 제로 트러스트 아키텍처 연구, 컨설팅, 구축 및 운영 지원<br>
+                    차세대 보안 패러다임으로 디지털 전환을 안전하게 실현합니다
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary" data-i18n="btn_consult">무료 상담 신청</a>
+                    <a href="#services" class="btn btn-secondary" data-i18n="btn_more">서비스 알아보기</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">15+</div>
+                        <div class="stat-label" data-i18n="stat_projects">금융권 프로젝트</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">99.9%</div>
+                        <div class="stat-label" data-i18n="stat_availability">시스템 가용성</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">24/7</div>
+                        <div class="stat-label" data-i18n="stat_security">보안 모니터링</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="security-shield">
+                    <div class="shield-layer layer-1"></div>
+                    <div class="shield-layer layer-2"></div>
+                    <div class="shield-layer layer-3"></div>
+                    <div class="shield-core"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="section_about_title">회사 소개</h2>
+                <p class="section-subtitle" data-i18n="section_about_subtitle">금융권 최고의 제로 트러스트 보안 전문 기업</p>
+            </div>
+            <div class="about-content">
+                <div class="about-card">
+                    <div class="about-icon">🎯</div>
+                    <h3 data-i18n="about_vision_title">우리의 비전</h3>
+                    <p data-i18n="about_vision_desc">금융권 제로 트러스트 아키텍처의 선도 기업으로서, 안전하고 신뢰할 수 있는 디지털 금융 환경을 구축합니다.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">💡</div>
+                    <h3 data-i18n="about_mission_title">우리의 미션</h3>
+                    <p data-i18n="about_mission_desc">최신 보안 기술과 금융권 전문성을 결합하여 고객의 디지털 전환을 안전하게 지원합니다.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon">⭐</div>
+                    <h3 data-i18n="about_value_title">핵심 가치</h3>
+                    <p data-i18n="about_value_desc">전문성, 신뢰성, 혁신성을 바탕으로 고객 중심의 맞춤형 보안 솔루션을 제공합니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="section_services_title">서비스</h2>
+                <p class="section-subtitle" data-i18n="section_services_subtitle">컨설팅부터 운영까지, 원스톱 제로 트러스트 서비스</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                            <circle cx="30" cy="30" r="28" stroke="url(#serviceGrad1)" stroke-width="2" />
+                            <path d="M20 30L27 37L40 24" stroke="url(#serviceGrad1)" stroke-width="3"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                            <defs>
+                                <linearGradient id="serviceGrad1" x1="0" y1="0" x2="60" y2="60">
+                                    <stop offset="0%" stop-color="#667eea" />
+                                    <stop offset="100%" stop-color="#764ba2" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3 data-i18n="title_consulting">보안 컨설팅</h3>
+                    <p data-i18n="service_consult_desc">현황 분석, Gap 분석, 제로 트러스트 전략 수립 및 로드맵 설계</p>
+                    <ul class="service-features">
+                        <li data-i18n="feat_maturity_eval">보안 성숙도 평가</li>
+                        <li data-i18n="feat_risk_anal">위험 분석 및 평가</li>
+                        <li data-i18n="feat_compl_anal">컴플라이언스 분석</li>
+                        <li data-i18n="feat_arch_design">아키텍처 설계</li>
+                    </ul>
+                    <a href="services-consulting.html" class="service-link" data-i18n="btn_view_detail">자세히 보기 →</a>
+                </div>
+
+                <div class="service-card featured">
+                    <div class="featured-badge" data-i18n="badge_popular">인기</div>
+                    <div class="service-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                            <rect x="10" y="10" width="40" height="40" rx="8" stroke="url(#serviceGrad2)"
+                                stroke-width="2" />
+                            <path d="M25 30L30 35L35 25" stroke="url(#serviceGrad2)" stroke-width="3"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                            <defs>
+                                <linearGradient id="serviceGrad2" x1="0" y1="0" x2="60" y2="60">
+                                    <stop offset="0%" stop-color="#f093fb" />
+                                    <stop offset="100%" stop-color="#f5576c" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3 data-i18n="title_implementation">시스템 구축</h3>
+                    <p data-i18n="service_impl_desc">제로 트러스트 인프라 구축, 보안 솔루션 통합 및 구현</p>
+                    <ul class="service-features">
+                        <li data-i18n="feat_iam_pam">IAM/PAM 구축</li>
+                        <li data-i18n="feat_ztna_impl">ZTNA 구현</li>
+                        <li data-i18n="feat_micro_seg">마이크로 세그멘테이션</li>
+                        <li data-i18n="feat_siem_soar">SIEM/SOAR 통합</li>
+                    </ul>
+                    <a href="services-implementation.html" class="service-link" data-i18n="btn_view_detail">자세히 보기 →</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                            <circle cx="30" cy="30" r="20" stroke="url(#serviceGrad3)" stroke-width="2" />
+                            <path d="M30 20V30L35 35" stroke="url(#serviceGrad3)" stroke-width="3"
+                                stroke-linecap="round" />
+                            <defs>
+                                <linearGradient id="serviceGrad3" x1="0" y1="0" x2="60" y2="60">
+                                    <stop offset="0%" stop-color="#4facfe" />
+                                    <stop offset="100%" stop-color="#00f2fe" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3 data-i18n="title_operation">운영 지원</h3>
+                    <p data-i18n="service_oper_desc">24/7 보안 모니터링, 인시던트 대응 및 지속적인 개선</p>
+                    <ul class="service-features">
+                        <li data-i18n="feat_soc_oper">24/7 SOC 운영</li>
+                        <li data-i18n="feat_threat_resp">위협 탐지 및 대응</li>
+                        <li data-i18n="feat_perf_mon">성능 모니터링</li>
+                        <li data-i18n="feat_reg_audit">정기 점검 및 개선</li>
+                    </ul>
+                    <a href="services-operation.html" class="service-link" data-i18n="btn_view_detail">자세히 보기 →</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                            <path
+                                d="M15 25L30 15L45 25V45C45 47.2091 43.2091 49 41 49H19C16.7909 49 15 47.2091 15 45V25Z"
+                                stroke="url(#serviceGrad4)" stroke-width="2" />
+                            <path d="M25 49V35H35V49" stroke="url(#serviceGrad4)" stroke-width="2" />
+                            <defs>
+                                <linearGradient id="serviceGrad4" x1="0" y1="0" x2="60" y2="60">
+                                    <stop offset="0%" stop-color="#fa709a" />
+                                    <stop offset="100%" stop-color="#fee140" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3 data-i18n="title_research">연구 개발</h3>
+                    <p data-i18n="service_rd_desc">최신 보안 기술 연구, 금융권 특화 솔루션 개발</p>
+                    <ul class="service-features">
+                        <li data-i18n="feat_zt_research">제로 트러스트 연구</li>
+                        <li data-i18n="feat_sec_tech">보안 기술 개발</li>
+                        <li data-i18n="feat_auto_tools">자동화 도구 개발</li>
+                        <li data-i18n="feat_whitepaper">백서 및 가이드</li>
+                    </ul>
+                    <a href="services-research.html" class="service-link" data-i18n="btn_view_detail">자세히 보기 →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section id="solutions" class="solutions">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="section_solutions_title">제로 트러스트 핵심 솔루션</h2>
+                <p class="section-subtitle" data-i18n="section_solutions_subtitle">7대 핵심 영역별 최적의 보안 솔루션</p>
+            </div>
+            <div class="solutions-tabs">
+                <button class="tab-btn active" data-tab="identity" data-i18n="tab_identity">신원 관리</button>
+                <button class="tab-btn" data-tab="device" data-i18n="tab_device">디바이스</button>
+                <button class="tab-btn" data-tab="network" data-i18n="tab_network">네트워크</button>
+                <button class="tab-btn" data-tab="application" data-i18n="tab_application">애플리케이션</button>
+                <button class="tab-btn" data-tab="data" data-i18n="tab_data">데이터</button>
+                <button class="tab-btn" data-tab="visibility" data-i18n="tab_visibility">가시성</button>
+                <button class="tab-btn" data-tab="automation" data-i18n="tab_automation">자동화</button>
+            </div>
+            <div class="solutions-content">
+                <div class="tab-content active" id="identity">
+                    <div class="solution-detail">
+                        <h3 data-i18n="sol_id_title">신원 관리 (Identity)</h3>
+                        <p class="solution-description" data-i18n="sol_id_desc">모든 접근은 강력한 인증을 거쳐야 합니다. 사용자, 디바이스,
+                            애플리케이션의 신원을 중심으로 보안 정책을 수립합니다.</p>
+                        <div class="solution-technologies">
+                            <div class="tech-item">
+                                <h4 data-i18n="sol_id_tech1_title">IAM (Identity and Access Management)</h4>
+                                <p data-i18n="sol_id_tech1_desc">Okta, Azure AD, Ping Identity, ForgeRock</p>
+                                <ul>
+                                    <li data-i18n="sol_id_tech1_li1">Single Sign-On (SSO)</li>
+                                    <li data-i18n="sol_id_tech1_li2">Multi-Factor Authentication (MFA)</li>
+                                    <li data-i18n="sol_id_tech1_li3">역할 기반 접근 제어 (RBAC)</li>
+                                </ul>
+                            </div>
+                            <div class="tech-item">
+                                <h4 data-i18n="sol_id_tech2_title">PAM (Privileged Access Management)</h4>
+                                <p data-i18n="sol_id_tech2_desc">CyberArk, BeyondTrust, HashiCorp Vault</p>
+                                <ul>
+                                    <li data-i18n="sol_id_tech2_li1">특권 계정 관리</li>
+                                    <li data-i18n="sol_id_tech2_li2">세션 모니터링 및 녹화</li>
+                                    <li data-i18n="sol_id_tech2_li3">Just-In-Time 권한 부여</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-content" id="device">
+                    <div class="solution-detail">
+                        <h3 data-i18n="sol_dev_title">디바이스 보안 (Devices)</h3>
+                        <p class="solution-description" data-i18n="sol_dev_desc">모든 디바이스의 보안 상태를 지속적으로 평가하고, 비인가 또는 취약한
+                            디바이스의 접근을 차단합니다.</p>
+                        <div class="solution-technologies">
+                            <div class="tech-item">
+                                <h4 data-i18n="sol_dev_tech1_title">EDR/XDR</h4>
+                                <p data-i18n="sol_dev_tech1_desc">CrowdStrike Falcon, SentinelOne, Cortex XDR</p>
+                                <ul>
+                                    <li data-i18n="sol_dev_tech1_li1">실시간 위협 탐지 및 대응</li>
+                                    <li data-i18n="sol_dev_tech1_li2">행위 기반 분석</li>
+                                    <li data-i18n="sol_dev_tech1_li3">자동 격리 및 복구</li>
+                                </ul>
+                            </div>
+                            <div class="tech-item">
+                                <h4 data-i18n="sol_dev_tech2_title">MDM/UEM</h4>
+                                <p data-i18n="sol_dev_tech2_desc">VMware Workspace ONE, Microsoft Intune</p>
+                                <ul>
+                                    <li data-i18n="sol_dev_tech2_li1">디바이스 등록 및 관리</li>
+                                    <li data-i18n="sol_dev_tech2_li2">정책 배포 및 강제</li>
+                                    <li data-i18n="sol_dev_tech2_li3">원격 초기화</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-content" id="network">
+                    <div class="solution-detail">
+                        <h3 data-i18n="sol_net_title">네트워크 보안 (Network)</h3>
+                        <p class="solution-description" data-i18n="sol_net_desc">네트워크 위치에 관계없이 보안 정책을 적용하고, 마이크로
+                            세그멘테이션으로 측면 이동을 차단합니다.</p>
+                        <div class="solution-technologies">
+                            <div class="tech-item">
+                                <h4 data-i18n="sol_net_tech1_title">ZTNA (Zero Trust Network Access)</h4>
+                                <p data-i18n="sol_net_tech1_desc">Zscaler, Palo Alto Prisma Access, Cloudflare</p>
+                                <ul>
+                                    <li data-i18n="sol_net_tech1_li1">애플리케이션 레벨 접근 제어</li>
+                                    <li data-i18n="sol_net_tech1_li2">VPN 대체</li>
+                                    <li data-i18n="sol_net_tech1_li3">컨텍스트 기반 접근 정책</li>
+                                </ul>
+                            </div>
+                            <div class="tech-item">
+                                <h4 data-i18n="sol_net_tech2_title">마이크로 세그멘테이션</h4>
+                                <p data-i18n="sol_net_tech2_desc">VMware NSX, Cisco ACI, Illumio</p>
+                                <ul>
+                                    <li data-i18n="sol_net_tech2_li1">워크로드 간 트래픽 제어</li>
+                                    <li data-i18n="sol_net_tech2_li2">동-서 트래픽 가시성</li>
+                                    <li data-i18n="sol_net_tech2_li3">정책 기반 세그멘테이션</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-content" id="application">
+                    <div class="solution-detail">
+                        <h3 data-i18n="sol_app_title">애플리케이션 보안 (Application)</h3>
+                        <p class="solution-description" data-i18n="sol_app_desc">애플리케이션 레벨에서 보안 정책을 적용하고, 마이크로서비스 간 통신을
+                            보호합니다.</p>
+                        <div class="solution-technologies">
+                            <div class="tech-item">
+                                <h4 data-i18n="sol_app_tech1_title">API 게이트웨이 및 보안</h4>
+                                <p data-i18n="sol_app_tech1_desc">Kong Gateway, Apigee, AWS API Gateway</p>
+                                <ul>
+                                    <li data-i18n="sol_app_tech1_li1">API 인증 및 인가</li>
+                                    <li data-i18n="sol_app_tech1_li2">Rate Limiting</li>
+                                    <li data-i18n="sol_app_tech1_li3">API 위협 탐지</li>
+                                </ul>
+                            </div>
+                            <div class="tech-item">
+                                <h4 data-i18n="sol_app_tech2_title">WAF (Web Application Firewall)</h4>
+                                <p data-i18n="sol_app_tech2_desc">Cloudflare WAF, AWS WAF, F5 Advanced WAF</p>
+                                <ul>
+                                    <li data-i18n="sol_app_tech2_li1">OWASP Top 10 방어</li>
+                                    <li data-i18n="sol_app_tech2_li2">DDoS 방어</li>
+                                    <li data-i18n="sol_app_tech2_li3">Bot 관리</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-content" id="data">
+                    <div class="solution-detail">
+                        <h3 data-i18n="sol_data_title">데이터 보안 (Data)</h3>
+                        <p class="solution-description" data-i18n="sol_data_desc">데이터 중심 보안으로 데이터 분류 및 라이프사이클을 관리합니다.
+                        </p>
+                        <div class="solution-technologies">
+                            <div class="tech-item">
+                                <h4 data-i18n="sol_data_tech1_title">DLP (Data Loss Prevention)</h4>
+                                <p data-i18n="sol_data_tech1_desc">Symantec DLP, McAfee DLP, Forcepoint</p>
+                                <ul>
+                                    <li data-i18n="sol_data_tech1_li1">데이터 검색 및 분류</li>
+                                    <li data-i18n="sol_data_tech1_li2">데이터 유출 탐지 및 차단</li>
+                                    <li data-i18n="sol_data_tech1_li3">정책 기반 암호화</li>
+                                </ul>
+                            </div>
+                            <div class="tech-item">
+                                <h4 data-i18n="sol_data_tech2_title">데이터 암호화</h4>
+                                <p data-i18n="sol_data_tech2_desc">Thales CipherTrust, AWS KMS, Azure Key Vault</p>
+                                <ul>
+                                    <li data-i18n="sol_data_tech2_li1">저장 데이터 암호화</li>
+                                    <li data-i18n="sol_data_tech2_li2">전송 데이터 암호화</li>
+                                    <li data-i18n="sol_data_tech2_li3">키 관리</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-content" id="visibility">
+                    <div class="solution-detail">
+                        <h3 data-i18n="sol_vis_title">가시성 및 분석 (Visibility & Analytics)</h3>
+                        <p class="solution-description" data-i18n="sol_vis_desc">모든 활동에 대한 실시간 가시성을 확보하고, 이상 행위를 탐지합니다.
+                        </p>
+                        <div class="solution-technologies">
+                            <div class="tech-item">
+                                <h4 data-i18n="sol_vis_tech1_title">SIEM</h4>
+                                <p data-i18n="sol_vis_tech1_desc">Splunk, IBM QRadar, Microsoft Sentinel</p>
+                                <ul>
+                                    <li data-i18n="sol_vis_tech1_li1">로그 수집 및 정규화</li>
+                                    <li data-i18n="sol_vis_tech1_li2">실시간 상관 분석</li>
+                                    <li data-i18n="sol_vis_tech1_li3">위협 탐지 룰</li>
+                                </ul>
+                            </div>
+                            <div class="tech-item">
+                                <h4 data-i18n="sol_vis_tech2_title">UEBA</h4>
+                                <p data-i18n="sol_vis_tech2_desc">Exabeam, Securonix, Gurucul</p>
+                                <ul>
+                                    <li data-i18n="sol_vis_tech2_li1">기준선 행위 분석</li>
+                                    <li data-i18n="sol_vis_tech2_li2">이상 행위 탐지</li>
+                                    <li data-i18n="sol_vis_tech2_li3">내부자 위협 탐지</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-content" id="automation">
+                    <div class="solution-detail">
+                        <h3 data-i18n="sol_auto_title">자동화 및 오케스트레이션 (Automation)</h3>
+                        <p class="solution-description" data-i18n="sol_auto_desc">보안 정책의 자동화된 적용과 인시던트 대응 자동화를 실현합니다.
+                        </p>
+                        <div class="solution-technologies">
+                            <div class="tech-item">
+                                <h4 data-i18n="sol_auto_tech1_title">SOAR</h4>
+                                <p data-i18n="sol_auto_tech1_desc">Palo Alto XSOAR, Splunk Phantom, IBM Resilient</p>
+                                <ul>
+                                    <li data-i18n="sol_auto_tech1_li1">플레이북 자동화</li>
+                                    <li data-i18n="sol_auto_tech1_li2">인시던트 대응 오케스트레이션</li>
+                                    <li data-i18n="sol_auto_tech1_li3">위협 인텔리전스 통합</li>
+                                </ul>
+                            </div>
+                            <div class="tech-item">
+                                <h4 data-i18n="sol_auto_tech2_title">DevSecOps</h4>
+                                <p data-i18n="sol_auto_tech2_desc">GitLab CI/CD, Jenkins, GitHub Actions</p>
+                                <ul>
+                                    <li data-i18n="sol_auto_tech2_li1">자동화된 보안 테스팅</li>
+                                    <li data-i18n="sol_auto_tech2_li2">컨테이너 이미지 스캔</li>
+                                    <li data-i18n="sol_auto_tech2_li3">정책 기반 배포</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="process">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="section_process_title">프로세스</h2>
+                <p class="section-subtitle" data-i18n="section_process_subtitle">체계적이고 검증된 제로 트러스트 도입 절차</p>
+            </div>
+            <div class="process-timeline">
+                <div class="process-step">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3 data-i18n="proc_step1_title">현황 분석 및 평가</h3>
+                        <p class="step-duration" data-i18n="proc_step1_desc">현황 조사 및 보안 성숙도 평가를 통한 Gap 분석</p>
+                        <ul>
+                            <li data-i18n="proc_step1_li1">현황 조사 (As-Is Analysis)</li>
+                            <li data-i18n="proc_step1_li2">보안 성숙도 평가</li>
+                            <li data-i18n="proc_step1_li3">Gap 분석 및 위험 평가</li>
+                            <li data-i18n="proc_step1_li4">컴플라이언스 분석</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3 data-i18n="proc_step2_title">전략 수립 및 설계</h3>
+                        <p class="step-duration" data-i18n="proc_step2_desc">목표 아키텍처 설계 및 구현 로드맵 수립</p>
+                        <ul>
+                            <li data-i18n="proc_step2_li1">제로 트러스트 전략 수립</li>
+                            <li data-i18n="proc_step2_li2">목표 아키텍처 설계</li>
+                            <li data-i18n="proc_step2_li3">솔루션 선정</li>
+                            <li data-i18n="proc_step2_li4">구현 계획 수립</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3 data-i18n="proc_step3_title">구축 및 구현</h3>
+                        <p class="step-duration" data-i18n="proc_step3_desc">단계적 솔루션 도입 및 아키텍처 구현</p>
+                        <ul>
+                            <li data-i18n="proc_step3_li1">파일럿 구현</li>
+                            <li data-i18n="proc_step3_li2">확대 적용</li>
+                            <li data-i18n="proc_step3_li3">영역별 구현</li>
+                            <li data-i18n="proc_step3_li4">통합 테스트</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3 data-i18n="proc_step4_title">운영 이관 및 안정화</h3>
+                        <p class="step-duration" data-i18n="proc_step4_desc">운영 안정화 지원 및 전문팀 이관</p>
+                        <ul>
+                            <li data-i18n="proc_step4_li1">운영 이관</li>
+                            <li data-i18n="proc_step4_li2">안정화 지원</li>
+                            <li data-i18n="proc_step4_li3">성과 측정</li>
+                            <li data-i18n="proc_step4_li4">운영팀 교육</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="step-number">05</div>
+                    <div class="step-content">
+                        <h3 data-i18n="proc_step5_title">지속적 개선</h3>
+                        <p class="step-duration" data-i18n="proc_step5_desc">보안 정책 최적화 및 정기 기술 업데이트</p>
+                        <ul>
+                            <li data-i18n="proc_step5_li1">정기 점검 및 평가</li>
+                            <li data-i18n="proc_step5_li2">정책 및 프로세스 개선</li>
+                            <li data-i18n="proc_step5_li3">기술 업데이트</li>
+                            <li data-i18n="proc_step5_li4">교육 및 인식 제고</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="section_contact_title">문의하기</h2>
+                <p class="section-subtitle" data-i18n="section_contact_subtitle">제로 트러스트 아키텍처 도입을 위한 첫 걸음을 시작하세요</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 data-i18n="contact_company_name">ZeroTrust Lab</h3>
+                    <div class="info-item">
+                        <div class="info-icon">📍</div>
+                        <div>
+                            <h4 data-i18n="contact_address_label">주소</h4>
+                            <p data-i18n="contact_address_val">서울특별시 강남구 테헤란로 123<br>제로트러스트타워 10층</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">📞</div>
+                        <div>
+                            <h4 data-i18n="contact_phone_label">전화</h4>
+                            <p>02-1234-5678</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">📧</div>
+                        <div>
+                            <h4 data-i18n="contact_email_label">이메일</h4>
+                            <p>contact@zerotrustlab.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">⏰</div>
+                        <div>
+                            <h4 data-i18n="contact_hours_label">운영 시간</h4>
+                            <p data-i18n="contact_hours_val">평일 09:00 - 18:00<br>주말 및 공휴일 휴무</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="inquiry-form">
+                        <div class="form-group">
+                            <label for="company" data-i18n="form_company">회사명 *</label>
+                            <input type="text" id="company" name="company" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name" data-i18n="form_name">담당자명 *</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="position" data-i18n="form_position">직책</label>
+                                <input type="text" id="position" name="position">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email" data-i18n="form_email">이메일 *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone" data-i18n="form_phone">연락처 *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="service" data-i18n="form_service">관심 서비스 *</label>
+                            <select id="service" name="service" required>
+                                <option value="" data-i18n="form_select_placeholder">선택하세요</option>
+                                <option value="consulting" data-i18n="form_opt_consulting">보안 컨설팅</option>
+                                <option value="implementation" data-i18n="form_opt_implementation">시스템 구축</option>
+                                <option value="operation" data-i18n="form_opt_operation">운영 지원</option>
+                                <option value="research" data-i18n="form_opt_research">연구 개발</option>
+                                <option value="all" data-i18n="form_opt_all">전체 서비스</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" data-i18n="form_message">문의 내용 *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-large" data-i18n="form_submit">상담 신청하기</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="20" cy="20" r="18" stroke="#667eea" stroke-width="2" />
+                            <path d="M20 8L20 32M12 20L28 20" stroke="#667eea" stroke-width="2"
+                                stroke-linecap="round" />
+                            <circle cx="20" cy="20" r="4" fill="#667eea" />
+                        </svg>
+                        <span data-i18n="footer_logo_text">ZeroTrust Lab</span>
+                    </div>
+                    <p data-i18n="footer_desc">ZeroTrust Lab은 금융보안을 넘어 디지털 신뢰 사회를 선도하는 제로 트러스트 아키텍처 전문 연구소입니다.</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer_services">Services</h4>
+                    <ul>
+                        <li><a href="services-consulting.html" data-i18n="title_consulting">보안 컨설팅</a></li>
+                        <li><a href="services-implementation.html" data-i18n="title_implementation">시스템 구축</a></li>
+                        <li><a href="services-operation.html" data-i18n="title_operation">운영 지원</a></li>
+                        <li><a href="services-research.html" data-i18n="title_research">연구 개발</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer_company">Company</h4>
+                    <ul>
+                        <li><a href="index.html#about" data-i18n="nav_about">회사소개</a></li>
+                        <li><a href="insights.html" data-i18n="nav_insights">ZT Insights</a></li>
+                        <li><a href="index.html#contact" data-i18n="nav_contact">문의하기</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer_contact">Contact</h4>
+                    <ul>
+                        <li>📞 02-1234-5678</li>
+                        <li>📧 contact@zerotrustlab.com</li>
+                        <li data-i18n="footer_address">서울특별시 영등포구 여의대로 108</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="copyright">&copy; 2026 ZeroTrust Lab. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#" data-i18n="footer_privacy">개인정보처리방침</a>
+                    <a href="#" data-i18n="footer_terms">이용약관</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

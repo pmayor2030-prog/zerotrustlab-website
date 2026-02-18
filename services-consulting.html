@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="description" content="ZeroTrust Lab 보안 컨설팅 서비스 - 금융회사를 위한 제로 트러스트 아키텍처 컨설팅 및 전략 수립">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="theme-color" content="#0a0e27">
+    <title>보안 컨설팅 서비스 - ZeroTrust Lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="20" cy="20" r="18" stroke="url(#gradient1)" stroke-width="2" />
+                    <path d="M20 8L20 32M12 20L28 20" stroke="url(#gradient1)" stroke-width="2"
+                        stroke-linecap="round" />
+                    <circle cx="20" cy="20" r="4" fill="url(#gradient1)" />
+                    <defs>
+                        <linearGradient id="gradient1" x1="0" y1="0" x2="40" y2="40">
+                            <stop offset="0%" stop-color="#667eea" />
+                            <stop offset="100%" stop-color="#764ba2" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span class="logo-text">ZeroTrust Lab</span>
+            </a>
+            <div class="lang-switcher">
+                <button class="lang-btn" data-lang="ko">KR</button>
+                <button class="lang-btn" data-lang="en">EN</button>
+                <button class="lang-btn" data-lang="jp">JP</button>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html#home" class="nav-link" data-i18n="nav_home">홈</a></li>
+                <li><a href="index.html#about" class="nav-link" data-i18n="nav_about">회사소개</a></li>
+                <li><a href="index.html#services" class="nav-link active" data-i18n="nav_services">서비스</a></li>
+                <li><a href="index.html#solutions" class="nav-link" data-i18n="nav_solutions">솔루션</a></li>
+                <li><a href="insights.html" class="nav-link" data-i18n="nav_insights">ZT Insights</a></li>
+                <li><a href="index.html#contact" class="nav-link" data-i18n="nav_contact">문의하기</a></li>
+            </ul>
+            <button class="mobile-menu-toggle" id="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Service Hero -->
+    <section class="service-hero">
+        <div class="hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+        </div>
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html" data-i18n="nav_home">홈</a> / <a href="index.html#services"
+                    data-i18n="nav_services">서비스</a> / <span data-i18n="title_consulting">보안 컨설팅</span>
+            </div>
+            <h1 class="page-title" data-i18n="title_consulting">보안 컨설팅 서비스</h1>
+            <p class="page-subtitle" data-i18n="consult_subtitle">금융회사의 제로 트러스트 아키텍처 도입을 위한 전문 컨설팅</p>
+        </div>
+    </section>
+
+    <!-- Service Overview -->
+    <section class="service-overview">
+        <div class="container">
+            <div class="overview-grid">
+                <div class="overview-content">
+                    <h2 data-i18n="consult_overview_title">제로 트러스트 보안 컨설팅이란?</h2>
+                    <p class="lead" data-i18n="consult_overview_lead">제로 트러스트는 "절대 신뢰하지 말고, 항상 검증하라(Never Trust, Always
+                        Verify)"는 원칙에 기반한 차세대 보안 패러다임입니다.
+                    </p>
+                    <p data-i18n="consult_overview_p1">기존의 경계 기반 보안 모델에서 벗어나, 모든 사용자, 디바이스, 애플리케이션을 지속적으로 검증하고 최소 권한 원칙을
+                        적용하여 조직의 보안 태세를 근본적으로 강화합니다.
+                    </p>
+                    <p data-i18n="consult_overview_p2">ZeroTrust Lab의 보안 컨설팅 서비스는 금융회사의 현황을 정확히 분석하고, 최적의 제로 트러스트 전략을
+                        수립하여 안전한 디지털 전환을 지원합니다.</p>
+                </div>
+                <div class="overview-stats">
+                    <div class="stat-box">
+                        <div class="stat-value">15+</div>
+                        <div class="stat-label" data-i18n="stat_consult_proj">금융권 컨설팅 프로젝트</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-value">100%</div>
+                        <div class="stat-label" data-i18n="stat_cust_sat">고객 만족도</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-value">24개</div>
+                        <div class="stat-label" data-i18n="stat_deliverables">전문 산출물</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-value">4-6주</div>
+                        <div class="stat-label" data-i18n="stat_consult_avg_period">평균 컨설팅 기간</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why ZeroTrust -->
+    <section class="why-zerotrust">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="why_zt_title">왜 제로 트러스트가 필요한가?</h2>
+                <p class="section-subtitle" data-i18n="why_zt_subtitle">변화하는 위협 환경과 비즈니스 요구사항</p>
+            </div>
+            <div class="reasons-grid">
+                <div class="reason-card">
+                    <div class="reason-icon">🌐</div>
+                    <h3 data-i18n="why_zt_card1_title">클라우드 전환</h3>
+                    <p data-i18n="why_zt_card1_desc">온프레미스에서 클라우드로의 전환이 가속화되면서 기존 경계 기반 보안 모델의 한계가 명확해졌습니다.</p>
+                    <ul>
+                        <li data-i18n="why_zt_card1_li1">하이브리드 클라우드 환경 증가</li>
+                        <li data-i18n="why_zt_card1_li2">SaaS 애플리케이션 확산</li>
+                        <li data-i18n="why_zt_card1_li3">경계의 모호화</li>
+                    </ul>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon">🏠</div>
+                    <h3 data-i18n="why_zt_card2_title">원격 근무 확대</h3>
+                    <p data-i18n="why_zt_card2_desc">재택근무와 하이브리드 근무 환경이 일상화되면서 언제 어디서나 안전한 접근이 필요합니다.</p>
+                    <ul>
+                        <li data-i18n="why_zt_card2_li1">BYOD(Bring Your Own Device) 증가</li>
+                        <li data-i18n="why_zt_card2_li2">다양한 네트워크 환경</li>
+                        <li data-i18n="why_zt_card2_li3">엔드포인트 보안 중요성 증대</li>
+                    </ul>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon">⚠️</div>
+                    <h3 data-i18n="why_zt_card3_title">고도화된 위협</h3>
+                    <p data-i18n="why_zt_card3_desc">랜섬웨어, APT 공격 등 사이버 위협이 지능화되고 있으며, 내부자 위협도 증가하고 있습니다.</p>
+                    <ul>
+                        <li data-i18n="why_zt_card3_li1">측면 이동(Lateral Movement) 공격</li>
+                        <li data-i18n="why_zt_card3_li2">제로데이 취약점 악용</li>
+                        <li data-i18n="why_zt_card3_li3">공급망 공격 증가</li>
+                    </ul>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon">📜</div>
+                    <h3 data-i18n="why_zt_card4_title">규제 강화</h3>
+                    <p data-i18n="why_zt_card4_desc">금융권 보안 규제가 강화되면서 더 높은 수준의 보안 통제가 요구됩니다.</p>
+                    <ul>
+                        <li data-i18n="why_zt_card4_li1">전자금융감독규정 강화</li>
+                        <li data-i18n="why_zt_card4_li2">개인정보보호법 준수</li>
+                        <li data-i18n="why_zt_card4_li3">금융보안원 가이드라인</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Consulting Services -->
+    <section class="consulting-services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="consult_detail_title">컨설팅 서비스 상세</h2>
+                <p class="section-subtitle" data-i18n="consult_detail_subtitle">체계적이고 전문적인 4단계 컨설팅 프로세스</p>
+            </div>
+
+            <div class="service-detail-section">
+                <div class="service-step">
+                    <div class="step-header">
+                        <div class="step-badge">Step 1</div>
+                        <h3 data-i18n="consult_step1_title">현황 분석 (As-Is Analysis)</h3>
+                        <span class="step-duration" data-i18n="duration_1_2w">1-2주</span>
+                    </div>
+                    <div class="step-content">
+                        <p class="step-description" data-i18n="consult_step1_desc">조직의 현재 IT 및 보안 환경을 종합적으로 분석하여 개선이 필요한
+                            영역을 식별합니다.</p>
+
+                        <div class="activities">
+                            <h4 data-i18n="label_major_activities">주요 활동</h4>
+                            <div class="activity-grid">
+                                <div class="activity-item">
+                                    <strong data-i18n="activity_interview_title">인터뷰 및 워크샵</strong>
+                                    <ul>
+                                        <li data-i18n="activity_interview_li1">경영진 인터뷰 (비즈니스 목표)</li>
+                                        <li data-i18n="activity_interview_li2">IT 부서 인터뷰 (인프라, 애플리케이션)</li>
+                                        <li data-i18n="activity_interview_li3">보안 부서 인터뷰 (정책, 통제)</li>
+                                        <li data-i18n="activity_interview_li4">사용자 인터뷰 (업무 프로세스)</li>
+                                    </ul>
+                                </div>
+                                <div class="activity-item">
+                                    <strong data-i18n="activity_docs_title">문서 검토</strong>
+                                    <ul>
+                                        <li data-i18n="activity_docs_li1">IT 아키텍처 문서</li>
+                                        <li data-i18n="activity_docs_li2">네트워크 다이어그램</li>
+                                        <li data-i18n="activity_docs_li3">보안 정책 및 절차</li>
+                                        <li data-i18n="activity_docs_li4">컴플라이언스 문서</li>
+                                    </ul>
+                                </div>
+                                <div class="activity-item">
+                                    <strong data-i18n="activity_tech_env_title">기술 환경 조사</strong>
+                                    <ul>
+                                        <li data-i18n="activity_tech_env_li1">네트워크 토폴로지 분석</li>
+                                        <li data-i18n="activity_tech_env_li2">애플리케이션 인벤토리</li>
+                                        <li data-i18n="activity_tech_env_li3">데이터 흐름 분석</li>
+                                        <li data-i18n="activity_tech_env_li4">보안 솔루션 현황</li>
+                                    </ul>
+                                </div>
+                                <div class="activity-item">
+                                    <strong data-i18n="activity_user_dev_title">사용자 및 디바이스</strong>
+                                    <ul>
+                                        <li data-i18n="activity_user_dev_li1">사용자 계정 분석</li>
+                                        <li data-i18n="activity_user_dev_li2">디바이스 인벤토리</li>
+                                        <li data-i18n="activity_user_dev_li3">접근 패턴 분석</li>
+                                        <li data-i18n="activity_user_dev_li4">BYOD 현황</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="deliverables">
+                            <h4 data-i18n="label_deliverables">산출물</h4>
+                            <ul>
+                                <li data-i18n="sample_as_is">📄 현황 분석 보고서 (As-Is Report) <button
+                                        class="btn btn-secondary btn-xs view-sample" data-title="현황 분석 보고서"
+                                        data-type="📄" data-i18n="btn_view_sample">샘플 보기</button></li>
+                                <li data-i18n="sample_network">🗺️ 네트워크 다이어그램 <button
+                                        class="btn btn-secondary btn-xs view-sample" data-title="네트워크 다이어그램"
+                                        data-type="🗺️" data-i18n="btn_view_sample">샘플 보기</button></li>
+                                <li data-i18n="sample_app_map">📊 애플리케이션 맵 <button
+                                        class="btn btn-secondary btn-xs view-sample" data-title="애플리케이션 맵"
+                                        data-type="📊" data-i18n="btn_view_sample">샘플 보기</button></li>
+                                <li data-i18n="sample_dfd">🔄 데이터 흐름도 (DFD) <button
+                                        class="btn btn-secondary btn-xs view-sample" data-title="데이터 흐름도" data-type="🔄"
+                                        data-i18n="btn_view_sample">샘플 보기</button></li>
+                                <li data-i18n="sample_inventory">📋 보안 솔루션 인벤토리 <button
+                                        class="btn btn-secondary btn-xs view-sample" data-title="솔루션 인벤토리"
+                                        data-type="📋" data-i18n="btn_view_sample">샘플 보기</button></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-step">
+                    <div class="step-header">
+                        <div class="step-badge">Step 2</div>
+                        <h3>보안 성숙도 평가</h3>
+                        <span class="step-duration">1-2주</span>
+                    </div>
+                    <div class="step-content">
+                        <p class="step-description">제로 트러스트 7대 핵심 영역별로 현재 보안 성숙도를 평가하고 목표 수준을 설정합니다.</p>
+
+                        <div class="maturity-areas">
+                            <h4 data-i18n="label_eval_areas">평가 영역</h4>
+                            <div class="maturity-grid">
+                                <div class="maturity-item">
+                                    <div class="maturity-icon">🔐</div>
+                                    <h5 data-i18n="tab_identity">신원 관리</h5>
+                                    <ul>
+                                        <li data-i18n="eval_id_li1">MFA 적용 범위</li>
+                                        <li data-i18n="eval_id_li2">IAM 솔루션 성숙도</li>
+                                        <li data-i18n="eval_id_li3">특권 계정 관리</li>
+                                        <li data-i18n="eval_id_li4">SSO 구현 수준</li>
+                                        <li data-i18n="eval_id_li5">신원 거버넌스</li>
+                                    </ul>
+                                </div>
+                                <div class="maturity-item">
+                                    <div class="maturity-icon">💻</div>
+                                    <h5 data-i18n="tab_device">디바이스</h5>
+                                    <ul>
+                                        <li data-i18n="eval_dev_li1">엔드포인트 보안</li>
+                                        <li data-i18n="eval_dev_li2">디바이스 관리 (MDM)</li>
+                                        <li data-i18n="eval_dev_li3">포스처 평가</li>
+                                        <li data-i18n="eval_dev_li4">BYOD 정책</li>
+                                        <li data-i18n="eval_dev_li5">디바이스 신뢰 평가</li>
+                                    </ul>
+                                </div>
+                                <div class="maturity-item">
+                                    <div class="maturity-icon">🌐</div>
+                                    <h5 data-i18n="tab_network">네트워크</h5>
+                                    <ul>
+                                        <li data-i18n="eval_net_li1">네트워크 세그멘테이션</li>
+                                        <li data-i18n="eval_net_li2">원격 접근 방식</li>
+                                        <li data-i18n="eval_net_li3">방화벽 정책</li>
+                                        <li data-i18n="eval_net_li4">네트워크 모니터링</li>
+                                        <li data-i18n="eval_net_li5">마이크로 세그멘테이션</li>
+                                    </ul>
+                                </div>
+                                <div class="maturity-item">
+                                    <div class="maturity-icon">📱</div>
+                                    <h5 data-i18n="tab_application">애플리케이션</h5>
+                                    <ul>
+                                        <li data-i18n="eval_app_li1">보안 테스팅</li>
+                                        <li data-i18n="eval_app_li2">API 보안</li>
+                                        <li data-i18n="eval_app_li3">WAF 적용</li>
+                                        <li data-i18n="eval_app_li4">DevSecOps 성숙도</li>
+                                        <li data-i18n="eval_app_li5">마이크로서비스 보안</li>
+                                    </ul>
+                                </div>
+                                <div class="maturity-item">
+                                    <div class="maturity-icon">🗄️</div>
+                                    <h5 data-i18n="tab_data">데이터</h5>
+                                    <ul>
+                                        <li data-i18n="eval_data_li1">데이터 분류 체계</li>
+                                        <li data-i18n="eval_data_li2">암호화 적용 범위</li>
+                                        <li data-i18n="eval_data_li3">DLP 솔루션</li>
+                                        <li data-i18n="eval_data_li4">데이터베이스 보안</li>
+                                        <li data-i18n="eval_data_li5">키 관리</li>
+                                    </ul>
+                                </div>
+                                <div class="maturity-item">
+                                    <div class="maturity-icon">👁️</div>
+                                    <h5 data-i18n="tab_visibility">가시성</h5>
+                                    <ul>
+                                        <li data-i18n="eval_vis_li1">SIEM 구현</li>
+                                        <li data-i18n="eval_vis_li2">로그 관리</li>
+                                        <li data-i18n="eval_vis_li3">위협 탐지</li>
+                                        <li data-i18n="eval_vis_li4">인시던트 대응</li>
+                                        <li data-i18n="eval_vis_li5">UEBA 적용</li>
+                                    </ul>
+                                </div>
+                                <div class="maturity-item">
+                                    <div class="maturity-icon">⚙️</div>
+                                    <h5 data-i18n="tab_automation">자동화</h5>
+                                    <ul>
+                                        <li data-i18n="eval_auto_li1">보안 자동화</li>
+                                        <li data-i18n="eval_auto_li2">DevSecOps</li>
+                                        <li data-i18n="eval_auto_li3">SOAR 구현</li>
+                                        <li data-i18n="eval_auto_li4">정책 자동화</li>
+                                        <li data-i18n="eval_auto_li5">IaC 보안</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="maturity-levels">
+                            <h4 data-i18n="label_maturity_levels">성숙도 레벨</h4>
+                            <div class="level-cards">
+                                <div class="level-card">
+                                    <div class="level-number">0</div>
+                                    <div class="level-name" data-i18n="maturity_l0_name">없음 (None)</div>
+                                    <p data-i18n="maturity_l0_desc">해당 영역의 보안 통제가 존재하지 않음</p>
+                                </div>
+                                <div class="level-card">
+                                    <div class="level-number">1</div>
+                                    <div class="level-name" data-i18n="maturity_l1_name">초기 (Initial)</div>
+                                    <p data-i18n="maturity_l1_desc">기본적인 보안 통제가 일부 적용됨</p>
+                                </div>
+                                <div class="level-card">
+                                    <div class="level-number">2</div>
+                                    <div class="level-name" data-i18n="maturity_l2_name">관리됨 (Managed)</div>
+                                    <p data-i18n="maturity_l2_desc">보안 통제가 체계적으로 관리됨</p>
+                                </div>
+                                <div class="level-card">
+                                    <div class="level-number">3</div>
+                                    <div class="level-name" data-i18n="maturity_l3_name">정의됨 (Defined)</div>
+                                    <p data-i18n="maturity_l3_desc">표준화된 프로세스와 정책이 수립됨</p>
+                                </div>
+                                <div class="level-card">
+                                    <div class="level-number">4</div>
+                                    <div class="level-name" data-i18n="maturity_l4_name">정량적 관리 (Quantitatively Managed)
+                                    </div>
+                                    <p data-i18n="maturity_l4_desc">측정 가능한 지표로 관리됨</p>
+                                </div>
+                                <div class="level-card">
+                                    <div class="level-number">5</div>
+                                    <div class="level-name" data-i18n="maturity_l5_name">최적화 (Optimizing)</div>
+                                    <p data-i18n="maturity_l5_desc">지속적인 개선이 이루어짐</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="deliverables">
+                            <h4 data-i18n="label_deliverables">산출물</h4>
+                            <ul>
+                                <li data-i18n="sample_maturity_report">📊 성숙도 평가 보고서 <button
+                                        class="btn btn-secondary btn-xs view-sample" data-title="성숙도 평가 보고서"
+                                        data-type="📊" data-i18n="btn_view_sample">샘플 보기</button></li>
+                                <li data-i18n="sample_maturity_heatmap">🗺️ 영역별 성숙도 히트맵 <button
+                                        class="btn btn-secondary btn-xs view-sample" data-title="성숙도 히트맵"
+                                        data-type="🗺️" data-i18n="btn_view_sample">샘플 보기</button></li>
+                                <li data-i18n="sample_benchmarking">📈 벤치마킹 분석 결과 <button
+                                        class="btn btn-secondary btn-xs view-sample" data-title="벤치마킹 분석" data-type="📈"
+                                        data-i18n="btn_view_sample">샘플 보기</button></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-step">
+                    <div class="step-header">
+                        <div class="step-badge">Step 3</div>
+                        <h3 data-i18n="consult_step3_title">Gap 분석 및 위험 평가</h3>
+                        <span class="step-duration" data-i18n="duration_1w">1주</span>
+                    </div>
+                    <div class="step-content">
+                        <p class="step-description" data-i18n="consult_step3_desc">현재 상태와 목표 상태 간의 격차를 분석하고, 보안 위험을 평가하여
+                            우선순위를 결정합니다.</p>
+
+                        <div class="gap-analysis">
+                            <h4 data-i18n="label_gap_process">Gap 분석 프로세스</h4>
+                            <div class="gap-steps">
+                                <div class="gap-step-item">
+                                    <div class="gap-step-number">1</div>
+                                    <div class="gap-step-content">
+                                        <h5 data-i18n="gap_proc_st1_title">목표 상태 정의</h5>
+                                        <p data-i18n="gap_proc_st1_desc">조직의 비즈니스 목표와 규제 요구사항을 고려하여 제로 트러스트 목표 상태를
+                                            정의합니다.</p>
+                                    </div>
+                                </div>
+                                <div class="gap-step-item">
+                                    <div class="gap-step-number">2</div>
+                                    <div class="gap-step-content">
+                                        <h5 data-i18n="gap_proc_st2_title">격차 식별</h5>
+                                        <p data-i18n="gap_proc_st2_desc">현재 상태와 목표 상태를 비교하여 기술적, 프로세스적, 인력 측면의 격차를
+                                            식별합니다.</p>
+                                    </div>
+                                </div>
+                                <div class="gap-step-item">
+                                    <div class="gap-step-number">3</div>
+                                    <div class="gap-step-content">
+                                        <h5 data-i18n="gap_proc_st3_title">영향 분석</h5>
+                                        <p data-i18n="gap_proc_st3_desc">각 격차가 비즈니스와 보안에 미치는 영향을 분석합니다.</p>
+                                    </div>
+                                </div>
+                                <div class="gap-step-item">
+                                    <div class="gap-step-number">4</div>
+                                    <div class="gap-step-content">
+                                        <h5 data-i18n="gap_proc_st4_title">개선 방안 도출</h5>
+                                        <p data-i18n="gap_proc_st4_desc">격차를 해소하기 위한 구체적인 개선 방안을 도출합니다.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="risk-assessment">
+                            <h4 data-i18n="label_risk_method">위험 평가 방법론</h4>
+                            <div class="risk-matrix">
+                                <div class="risk-criteria">
+                                    <div class="criteria-box">
+                                        <h5 data-i18n="risk_meth_l_title">발생 가능성 (Likelihood)</h5>
+                                        <ul>
+                                            <li data-i18n="risk_meth_l_li1"><strong>낮음:</strong> 발생 가능성이 매우 낮음</li>
+                                            <li data-i18n="risk_meth_l_li2"><strong>중간:</strong> 발생 가능성이 있음</li>
+                                            <li data-i18n="risk_meth_l_li3"><strong>높음:</strong> 발생 가능성이 높음</li>
+                                        </ul>
+                                    </div>
+                                    <div class="criteria-box">
+                                        <h5 data-i18n="risk_meth_i_title">영향도 (Impact)</h5>
+                                        <ul>
+                                            <li data-i18n="risk_meth_i_li1"><strong>낮음:</strong> 경미한 영향</li>
+                                            <li data-i18n="risk_meth_i_li2"><strong>중간:</strong> 중대한 영향</li>
+                                            <li data-i18n="risk_meth_i_li3"><strong>높음:</strong> 심각한 영향</li>
+                                            <li data-i18n="risk_meth_i_li4"><strong>치명적:</strong> 사업 연속성 위협</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="deliverables">
+                            <h4 data-i18n="label_deliverables">산출물</h4>
+                            <ul>
+                                <li data-i18n="sample_gap_report">📋 Gap 분석 보고서 <button
+                                        class="btn btn-secondary btn-xs view-sample" data-title="Gap 분석 보고서"
+                                        data-type="📋" data-i18n="btn_view_sample">샘플 보기</button></li>
+                                <li data-i18n="sample_risk_report">⚠️ 위험 평가 보고서 <button
+                                        class="btn btn-secondary btn-xs view-sample" data-title="위험 평가 보고서"
+                                        data-type="⚠️" data-i18n="btn_view_sample">샘플 보기</button></li>
+                                <li data-i18n="sample_risk_register">📊 위험 레지스터 (Risk Register) <button
+                                        class="btn btn-secondary btn-xs view-sample" data-title="위험 레지스터" data-type="📊"
+                                        data-i18n="btn_view_sample">샘플 보기</button></li>
+                                <li data-i18n="sample_risk_heatmap">🎯 위험 히트맵 (Risk Heatmap) <button
+                                        class="btn btn-secondary btn-xs view-sample" data-title="위험 히트맵" data-type="🎯"
+                                        data-i18n="btn_view_sample">샘플 보기</button></li>
+                                <li data-i18n="sample_recommendations">💡 개선 권고사항 <button
+                                        class="btn btn-secondary btn-xs view-sample" data-title="개선 권고사항" data-type="💡"
+                                        data-i18n="btn_view_sample">샘플 보기</button></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-step">
+                    <div class="step-header">
+                        <div class="step-badge">Step 4</div>
+                        <h3 data-i18n="consult_step4_title">전략 수립 및 로드맵</h3>
+                        <span class="step-duration" data-i18n="duration_1_2w">1-2주</span>
+                    </div>
+                    <div class="step-content">
+                        <p class="step-description" data-i18n="consult_step4_desc">조직에 최적화된 제로 트러스트 전략을 수립하고, 단계적 구현
+                            로드맵을 제시합니다.</p>
+
+                        <div class="strategy-components">
+                            <h4 data-i18n="label_strategy_elements">전략 수립 요소</h4>
+                            <div class="component-grid">
+                                <div class="component-item">
+                                    <h5 data-i18n="strategy_v_title">🎯 비전 및 목표</h5>
+                                    <ul>
+                                        <li data-i18n="strategy_v_li1">제로 트러스트 비전 정의</li>
+                                        <li data-i18n="strategy_v_li2">비즈니스 목표와 정렬</li>
+                                        <li data-i18n="strategy_v_li3">성공 지표 (KPI) 정의</li>
+                                        <li data-i18n="strategy_v_li4">측정 방법 수립</li>
+                                    </ul>
+                                </div>
+                                <div class="component-item">
+                                    <h5 data-i18n="strategy_p_title">📜 원칙 및 정책</h5>
+                                    <ul>
+                                        <li data-i18n="strategy_p_li1">제로 트러스트 원칙 정의</li>
+                                        <li data-i18n="strategy_p_li2">보안 정책 프레임워크</li>
+                                        <li data-i18n="strategy_p_li3">거버넌스 모델</li>
+                                        <li data-i18n="strategy_p_li4">역할 및 책임 (RACI)</li>
+                                    </ul>
+                                </div>
+                                <div class="component-item">
+                                    <h5 data-i18n="strategy_r_title">🗺️ 구현 로드맵</h5>
+                                    <ul>
+                                        <li data-i18n="strategy_r_li1">단계별 구현 계획</li>
+                                        <li data-i18n="strategy_r_li2">Quick Wins 식별</li>
+                                        <li data-i18n="strategy_r_li3">장기 목표 설정</li>
+                                        <li data-i18n="strategy_r_li4">마일스톤 정의</li>
+                                    </ul>
+                                </div>
+                                <div class="component-item">
+                                    <h5 data-i18n="strategy_i_title">💰 투자 계획</h5>
+                                    <ul>
+                                        <li data-i18n="strategy_i_li1">예산 추정</li>
+                                        <li data-i18n="strategy_i_li2">ROI 분석</li>
+                                        <li data-i18n="strategy_i_li3">비용 최적화 방안</li>
+                                        <li data-i18n="strategy_i_li4">단계별 투자 계획</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="roadmap-phases">
+                            <h4 data-i18n="label_roadmap_phases">로드맵 단계</h4>
+                            <div class="phase-timeline">
+                                <div class="phase-item">
+                                    <div class="phase-badge">Phase 1</div>
+                                    <h5 data-i18n="roadmap_ph1_title">기반 구축 (3-6개월)</h5>
+                                    <ul>
+                                        <li data-i18n="roadmap_ph1_li1">MFA 전사 적용</li>
+                                        <li data-i18n="roadmap_ph1_li2">기본 IAM 구축</li>
+                                        <li data-i18n="roadmap_ph1_li3">엔드포인트 보안 강화</li>
+                                        <li data-i18n="roadmap_ph1_li4">로그 수집 체계 구축</li>
+                                    </ul>
+                                </div>
+                                <div class="phase-item">
+                                    <div class="phase-badge">Phase 2</div>
+                                    <h5 data-i18n="roadmap_ph2_title">핵심 구현 (6-12개월)</h5>
+                                    <ul>
+                                        <li data-i18n="roadmap_ph2_li1">ZTNA 구현</li>
+                                        <li data-i18n="roadmap_ph2_li2">마이크로 세그멘테이션</li>
+                                        <li data-i18n="roadmap_ph2_li3">SIEM 고도화</li>
+                                        <li data-i18n="roadmap_ph2_li4">데이터 암호화 확대</li>
+                                    </ul>
+                                </div>
+                                <div class="phase-item">
+                                    <div class="phase-badge">Phase 3</div>
+                                    <h5 data-i18n="roadmap_ph3_title">고도화 (12-18개월)</h5>
+                                    <ul>
+                                        <li data-i18n="roadmap_ph3_li1">SOAR 구축</li>
+                                        <li data-i18n="roadmap_ph3_li2">UEBA 적용</li>
+                                        <li data-i18n="roadmap_ph3_li3">DevSecOps 파이프라인</li>
+                                        <li data-i18n="roadmap_ph3_li4">정책 자동화</li>
+                                    </ul>
+                                </div>
+                                <div class="phase-item">
+                                    <div class="phase-badge">Phase 4</div>
+                                    <h5 data-i18n="roadmap_ph4_title">최적화 (18-24개월)</h5>
+                                    <ul>
+                                        <li data-i18n="roadmap_ph4_li1">AI/ML 기반 위협 탐지</li>
+                                        <li data-i18n="roadmap_ph4_li2">완전 자동화</li>
+                                        <li data-i18n="roadmap_ph4_li3">지속적 개선</li>
+                                        <li data-i18n="roadmap_ph4_li4">성과 측정 및 개선</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="deliverables">
+                            <h4 data-i18n="label_deliverables">산출물</h4>
+                            <ul>
+                                <li data-i18n="sample_strategy">📘 제로 트러스트 전략 문서</li>
+                                <li data-i18n="sample_policy_fw">📜 보안 정책 프레임워크</li>
+                                <li data-i18n="sample_roadmap">🗺️ 구현 로드맵 (12-24개월)</li>
+                                <li data-i18n="sample_kpi">📊 KPI 대시보드 설계</li>
+                                <li data-i18n="sample_roi">💰 투자 계획 및 ROI 분석</li>
+                                <li data-i18n="sample_execution">📋 실행 계획서</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="benefits">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="consult_benefits_title">컨설팅 기대 효과</h2>
+                <p class="section-subtitle" data-i18n="consult_benefits_subtitle">제로 트러스트 도입으로 얻을 수 있는 가치</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">🛡️</div>
+                    <h3 data-i18n="benefit_sec_title">보안 태세 강화</h3>
+                    <ul>
+                        <li data-i18n="benefit_sec_li1">침해 사고 위험 70% 감소</li>
+                        <li data-i18n="benefit_sec_li2">측면 이동 공격 차단</li>
+                        <li data-i18n="benefit_sec_li3">내부자 위협 탐지 향상</li>
+                        <li data-i18n="benefit_sec_li4">제로데이 공격 대응력 강화</li>
+                    </ul>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">📜</div>
+                    <h3 data-i18n="benefit_reg_title">규제 준수</h3>
+                    <ul>
+                        <li data-i18n="benefit_reg_li1">전자금융감독규정 준수</li>
+                        <li data-i18n="benefit_reg_li2">개인정보보호법 대응</li>
+                        <li data-i18n="benefit_reg_li3">금융보안원 가이드라인 충족</li>
+                        <li data-i18n="benefit_reg_li4">감사 대응 시간 50% 단축</li>
+                    </ul>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">💰</div>
+                    <h3 data-i18n="benefit_cost_title">비용 절감</h3>
+                    <ul>
+                        <li data-i18n="benefit_cost_li1">보안 사고 대응 비용 감소</li>
+                        <li data-i18n="benefit_cost_li2">VPN 인프라 비용 절감</li>
+                        <li data-i18n="benefit_cost_li3">운영 효율성 30% 향상</li>
+                        <li data-i18n="benefit_cost_li4">통합 관리로 인건비 절감</li>
+                    </ul>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">⚡</div>
+                    <h3 data-i18n="benefit_prod_title">업무 생산성</h3>
+                    <ul>
+                        <li data-i18n="benefit_prod_li1">안전한 원격 근무 환경</li>
+                        <li data-i18n="benefit_prod_li2">SSO로 로그인 시간 단축</li>
+                        <li data-i18n="benefit_prod_li3">사용자 경험 개선</li>
+                        <li data-i18n="benefit_prod_li4">업무 연속성 보장</li>
+                    </ul>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">👁️</div>
+                    <h3 data-i18n="benefit_vis_title">가시성 확보</h3>
+                    <ul>
+                        <li data-i18n="benefit_vis_li1">모든 접근 활동 모니터링</li>
+                        <li data-i18n="benefit_vis_li2">실시간 위협 탐지</li>
+                        <li data-i18n="benefit_vis_li3">통합 대시보드</li>
+                        <li data-i18n="benefit_vis_li4">데이터 기반 의사결정</li>
+                    </ul>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🚀</div>
+                    <h3 data-i18n="benefit_dx_title">디지털 전환 가속</h3>
+                    <ul>
+                        <li data-i18n="benefit_dx_li1">안전한 클라우드 전환</li>
+                        <li data-i18n="benefit_dx_li2">DevSecOps 문화 정착</li>
+                        <li data-i18n="benefit_dx_li3">애자일 보안 체계</li>
+                        <li data-i18n="benefit_dx_li4">혁신 속도 향상</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies -->
+    <section class="case-studies">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="title_success_cases">성공 사례</h2>
+                <p class="section-subtitle" data-i18n="subtitle_success_cases">금융권 제로 트러스트 도입 레퍼런스</p>
+            </div>
+            <div class="cases-grid">
+                <div class="case-card">
+                    <div class="case-header">
+                        <h3 data-i18n="case_a_bank">A 은행</h3>
+                        <span class="case-type" data-i18n="type_city_bank">시중은행</span>
+                    </div>
+                    <div class="case-challenge">
+                        <h4 data-i18n="label_challenge">과제</h4>
+                        <p data-i18n="case_a_challenge">클라우드 전환 과정에서 보안 강화 필요, 레거시 시스템과의 통합</p>
+                    </div>
+                    <div class="case-solution">
+                        <h4 data-i18n="label_solution">솔루션</h4>
+                        <p data-i18n="case_a_solution">하이브리드 IAM 구축, ZTNA 도입, 마이크로 세그멘테이션</p>
+                    </div>
+                    <div class="case-results">
+                        <h4 data-i18n="label_results">성과</h4>
+                        <ul>
+                            <li data-i18n="case_a_res1">보안 사고 85% 감소</li>
+                            <li data-i18n="case_a_res2">원격 접근 보안 강화</li>
+                            <li data-i18n="case_a_res3">감사 대응 시간 60% 단축</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="case-card">
+                    <div class="case-header">
+                        <h3 data-i18n="case_b_sec">B 증권</h3>
+                        <span class="case-type" data-i18n="type_sec_firm">증권사</span>
+                    </div>
+                    <div class="case-challenge">
+                        <h4 data-i18n="label_challenge">과제</h4>
+                        <p data-i18n="case_b_challenge">재택근무 확대로 인한 보안 위험, 내부자 위협 증가</p>
+                    </div>
+                    <div class="case-solution">
+                        <h4 data-i18n="label_solution">솔루션</h4>
+                        <p data-i18n="case_b_solution">MFA 전사 적용, EDR 배포, SIEM 고도화, UEBA 도입</p>
+                    </div>
+                    <div class="case-results">
+                        <h4 data-i18n="label_results">성과</h4>
+                        <ul>
+                            <li data-i18n="case_b_res1">내부자 위협 탐지율 90% 향상</li>
+                            <li data-i18n="case_b_res2">평균 탐지 시간 70% 단축</li>
+                            <li data-i18n="case_b_res3">사용자 만족도 95%</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="case-card">
+                    <div class="case-header">
+                        <h3 data-i18n="case_c_ins">C 보험</h3>
+                        <span class="case-type" data-i18n="type_ins_firm">보험사</span>
+                    </div>
+                    <div class="case-challenge">
+                        <h4 data-i18n="label_challenge">과제</h4>
+                        <p data-i18n="case_c_challenge">개인정보 유출 위험, 규제 준수 압박, 복잡한 IT 환경</p>
+                    </div>
+                    <div class="case-solution">
+                        <h4 data-i18n="label_solution">솔루션</h4>
+                        <p data-i18n="case_c_solution">데이터 분류 및 암호화, DLP 구축, PAM 도입, CASB 적용</p>
+                    </div>
+                    <div class="case-results">
+                        <h4 data-i18n="label_results">성과</h4>
+                        <ul>
+                            <li data-i18n="case_c_res1">개인정보 암호화율 100%</li>
+                            <li data-i18n="case_c_res2">데이터 유출 사고 0건</li>
+                            <li data-i18n="case_c_res3">규제 준수 완벽 달성</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 data-i18n="cta_consult_title">제로 트러스트 여정을 시작하세요</h2>
+                <p data-i18n="cta_consult_subtitle">ZeroTrust Lab의 전문 컨설턴트가 귀사의 보안 혁신을 지원합니다</p>
+                <div class="cta-buttons">
+                    <a href="index.html#contact" class="btn btn-primary btn-large">무료 상담 신청</a>
+                    <a href="tel:02-1234-5678" class="btn btn-secondary btn-large">📞 02-1234-5678</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="20" cy="20" r="18" stroke="#667eea" stroke-width="2" />
+                            <path d="M20 8L20 32M12 20L28 20" stroke="#667eea" stroke-width="2"
+                                stroke-linecap="round" />
+                            <circle cx="20" cy="20" r="4" fill="#667eea" />
+                        </svg>
+                        <span>ZeroTrust Lab</span>
+                    </div>
+                    <p data-i18n="footer_desc">ZeroTrust Lab은 금융보안을 넘어 디지털 신뢰 사회를 선도하는 제로 트러스트 아키텍처 전문 연구소입니다.</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer_services">서비스</h4>
+                    <ul>
+                        <li><a href="services-consulting.html" data-i18n="title_consulting">보안 컨설팅</a></li>
+                        <li><a href="services-implementation.html" data-i18n="title_implementation">시스템 구축</a></li>
+                        <li><a href="services-operation.html" data-i18n="title_operation">운영 지원</a></li>
+                        <li><a href="services-research.html" data-i18n="title_research">연구 개발</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer_company">회사</h4>
+                    <ul>
+                        <li><a href="index.html#about" data-i18n="nav_about">회사 소개</a></li>
+                        <li><a href="index.html#process" data-i18n="nav_process">컨설팅 프로세스</a></li>
+                        <li><a href="index.html#solutions" data-i18n="nav_solutions">솔루션</a></li>
+                        <li><a href="index.html#contact" data-i18n="nav_contact">문의하기</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer_contact">문의</h4>
+                    <ul>
+                        <li>📞 02-1234-5678</li>
+                        <li>📧 contact@zerotrustlab.com</li>
+                        <li data-i18n="footer_address">서울특별시 영등포구 여의대로 108</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="copyright">&copy; 2026 ZeroTrust Lab. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#" data-i18n="footer_privacy">개인정보처리방침</a>
+                    <a href="#" data-i18n="footer_terms">이용약관</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

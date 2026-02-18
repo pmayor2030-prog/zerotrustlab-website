@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="description" content="ZeroTrust Lab 운영 지원 서비스 - 제로 트러스트 보안 인프라의 안정적인 운영 및 모니터링">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="theme-color" content="#0a0e27">
+    <title>운영 지원 서비스 - ZeroTrust Lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="20" cy="20" r="18" stroke="url(#gradient1)" stroke-width="2" />
+                    <path d="M20 8L20 32M12 20L28 20" stroke="url(#gradient1)" stroke-width="2"
+                        stroke-linecap="round" />
+                    <circle cx="20" cy="20" r="4" fill="url(#gradient1)" />
+                    <defs>
+                        <linearGradient id="gradient1" x1="0" y1="0" x2="40" y2="40">
+                            <stop offset="0%" stop-color="#667eea" />
+                            <stop offset="100%" stop-color="#764ba2" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span class="logo-text">ZeroTrust Lab</span>
+            </a>
+            <div class="lang-switcher">
+                <button class="lang-btn" data-lang="ko">KR</button>
+                <button class="lang-btn" data-lang="en">EN</button>
+                <button class="lang-btn" data-lang="jp">JP</button>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html#home" class="nav-link" data-i18n="nav_home">홈</a></li>
+                <li><a href="index.html#about" class="nav-link" data-i18n="nav_about">회사소개</a></li>
+                <li><a href="index.html#services" class="nav-link active" data-i18n="nav_services">서비스</a></li>
+                <li><a href="index.html#solutions" class="nav-link" data-i18n="nav_solutions">솔루션</a></li>
+                <li><a href="insights.html" class="nav-link" data-i18n="nav_insights">ZT Insights</a></li>
+                <li><a href="index.html#contact" class="nav-link" data-i18n="nav_contact">문의하기</a></li>
+            </ul>
+            <button class="mobile-menu-toggle" id="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Service Hero -->
+    <section class="service-hero">
+        <div class="hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+        </div>
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">홈</a> / <a href="index.html#services">서비스</a> / <span>운영 지원</span>
+            </div>
+            <h1 class="page-title" data-i18n="title_operation">운영 지원 서비스</h1>
+            <p class="page-subtitle" data-i18n="oper_subtitle">24/7 빈틈없는 모니터링과 신속한 인시던트 대응</p>
+        </div>
+    </section>
+
+    <!-- Service Overview -->
+    <section class="service-overview">
+        <div class="container">
+            <div class="overview-grid">
+                <div class="overview-content">
+                    <h2 data-i18n="oper_overview_title">지속 가능한 제로 트러스트 보안 운영</h2>
+                    <p class="lead" data-i18n="oper_overview_lead">구축된 제로 트러스트 시스템의 성능을 유지하고, 변화하는 보안 위협에 실시간으로 대응하며
+                        시스템을 지속적으로 최적화합니다.</p>
+                    <p data-i18n="oper_overview_p1">우리나라 금융권 특유의 보안 규제와 IT 환경을 깊이 이해하는 전문가들이 SOC 운영, 인시던트 대응, 정책 관리 등 모든
+                        영역에 걸쳐 프리미엄 운영 서비스를 제공합니다.
+                    </p>
+                    <p data-i18n="oper_overview_p2">단순한 모니터링을 넘어, 데이터 분석을 통한 지능형 위협 탐지와 자동화된 대응(SOAR) 체계를 운영하여 보안 운영
+                        효율성을 극대화합니다.</p>
+                </div>
+                <div class="overview-stats">
+                    <div class="stat-box">
+                        <div class="stat-value">24/7</div>
+                        <div class="stat-label" data-i18n="stat_monitoring">상시 모니터링</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-value">15min</div>
+                        <div class="stat-label" data-i18n="stat_resp_time">평균 대응 시간</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-value">99.9%</div>
+                        <div class="stat-label" data-i18n="stat_oper_detection">위협 탐지율</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-value">365d</div>
+                        <div class="stat-label" data-i18n="stat_oper_uptime">무중단 관리</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Operation Methodologies -->
+    <section class="why-zerotrust">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="label_oper_models">주요 운영 모델</h2>
+                <p class="section-subtitle" data-i18n="subtitle_oper_models">고객사 환경에 최적화된 유연한 운영 지원</p>
+            </div>
+            <div class="reasons-grid">
+                <div class="reason-card">
+                    <div class="reason-icon">🛡️</div>
+                    <h3 data-i18n="oper_model1_title">관제 센터(SOC) 운영</h3>
+                    <p data-i18n="oper_model1_desc">중앙 집중식 보안 운영 센터를 통해 전사 보안 이벤트를 통합 수집하고 실시간으로 위협을 분석합니다.</p>
+                    <ul>
+                        <li>SIEM 기반 통합 로그 분석</li>
+                        <li>지능형 위협 모델링</li>
+                        <li>공격 시나리오 분석</li>
+                    </ul>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon">⚡</div>
+                    <h3 data-i18n="oper_model2_title">인시던트 대응 (CERT)</h3>
+                    <p data-i18n="oper_model2_desc">보안 사고 발생 시 즉각적으로 대응팀을 투입하여 피해를 최소화하고 원인을 규명하여 재발을 방지합니다.</p>
+                    <ul>
+                        <li>긴급 차단 및 격리</li>
+                        <li>포렌식 및 원인 분석</li>
+                        <li>복구 프로세스 수행</li>
+                    </ul>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon">⚙️</div>
+                    <h3 data-i18n="oper_model3_title">보안 정책 및 설정 관리</h3>
+                    <p data-i18n="oper_model3_desc">제로 트러스트의 핵심인 IAM, ZTNA 정책을 비즈니스 변화에 맞춰 실시간으로 업데이트하고 관리합니다.</p>
+                    <ul>
+                        <li>접근 권한 정기 감사</li>
+                        <li>신규 사용자/앱 프로비저닝</li>
+                        <li>정책 정합성 검증</li>
+                    </ul>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon">📊</div>
+                    <h3 data-i18n="oper_model4_title">정기 점검 및 보고</h3>
+                    <p data-i18n="oper_model4_desc">시스템 건전성을 정기적으로 점검하고, 보안 성숙도 변화 추이를 분석하여 경영진 보고를 지원합니다.</p>
+                    <ul>
+                        <li>취약점 정기 스캔</li>
+                        <li>컴플라이언스 자가 점검</li>
+                        <li>월간/연간 보안 보고서</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Operation Process -->
+    <section class="consulting-services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="label_oper_process">운영 프로세스</h2>
+                <p class="section-subtitle" data-i18n="subtitle_oper_process">지속적인 개선을 위한 운영 라이프사이클</p>
+            </div>
+
+            <div class="service-detail-section">
+                <div class="service-step">
+                    <div class="step-header">
+                        <div class="step-badge">Phase 1</div>
+                        <h3 data-i18n="oper_phase1_title">상시 모니터링 및 분석</h3>
+                        <span class="step-duration" data-i18n="label_realtime">실시간</span>
+                    </div>
+                    <div class="step-content">
+                        <p class="step-description" data-i18n="oper_phase1_desc">모든 엔드포인트와 네트워크, 사용자 행위에 대한 데이터를 수집하고 이상
+                            징후를 탐지합니다.</p>
+                        <div class="deliverables">
+                            <h4 data-i18n="label_major_oper_deliverables">주요 관리 산출물</h4>
+                            <ul>
+                                <li>📈 일일 위협 요약 보고서 <button class="btn btn-secondary btn-xs view-sample"
+                                        data-title="위협 요약 보고서" data-type="📈" data-i18n="btn_view_sample">샘플 보기</button>
+                                </li>
+                                <li>🔔 실시간 경보 로그 <button class="btn btn-secondary btn-xs view-sample"
+                                        data-title="실시간 로그" data-type="🔔" data-i18n="btn_view_sample">샘플 보기</button>
+                                </li>
+                                <li>📊 SOC 운영 현황판 <button class="btn btn-secondary btn-xs view-sample"
+                                        data-title="SOC 대시보드" data-type="📊" data-i18n="btn_view_sample">샘플 보기</button>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-step">
+                    <div class="step-header">
+                        <div class="step-badge">Phase 2</div>
+                        <h3 data-i18n="oper_phase2_title">위협 대응 및 해소</h3>
+                        <span class="step-duration" data-i18n="label_on_incident">상황 발생 시</span>
+                    </div>
+                    <div class="step-content">
+                        <p class="step-description" data-i18n="oper_phase2_desc">탐지된 위협의 우선순위를 결정하고, 사전에 정의된 플레이북에 따라
+                            자동/수동 대응을 실시합니다.</p>
+                        <div class="deliverables">
+                            <h4 data-i18n="label_major_oper_deliverables">주요 관리 산출물</h4>
+                            <ul>
+                                <li>🚨 침해사고 분석 보고서 <button class="btn btn-secondary btn-xs view-sample"
+                                        data-title="침해사고 분석" data-type="🚨" data-i18n="btn_view_sample">샘플 보기</button>
+                                </li>
+                                <li>🔍 원인 분석 및 결과서 <button class="btn btn-secondary btn-xs view-sample"
+                                        data-title="원인 분석서" data-type="🔍" data-i18n="btn_view_sample">샘플 보기</button>
+                                </li>
+                                <li>🛠️ 긴급 조치 이력서 <button class="btn btn-secondary btn-xs view-sample"
+                                        data-title="조치 이력서" data-type="🛠️" data-i18n="btn_view_sample">샘플 보기</button>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-step">
+                    <div class="step-header">
+                        <div class="step-badge">Phase 3</div>
+                        <h3 data-i18n="oper_phase3_title">시스템 최적화 및 고도화</h3>
+                        <span class="step-duration" data-i18n="label_quarterly">매 분기</span>
+                    </div>
+                    <div class="step-content">
+                        <p class="step-description" data-i18n="oper_phase3_desc">운영 중 식별된 비효율적인 정책을 수정하고, 보안 위협 트렌드를
+                            반영하여 탐지 룰을 고도화합니다.</p>
+                        <div class="deliverables">
+                            <h4 data-i18n="label_major_oper_deliverables">주요 관리 산출물</h4>
+                            <ul>
+                                <li>⚙️ 보안 정책 개선 권고서 <button class="btn btn-secondary btn-xs view-sample"
+                                        data-title="정책 개선 권고" data-type="⚙️" data-i18n="btn_view_sample">샘플 보기</button>
+                                </li>
+                                <li>🛡️ 시스템 가용성 보고서 <button class="btn btn-secondary btn-xs view-sample"
+                                        data-title="가용성 보고서" data-type="🛡️" data-i18n="btn_view_sample">샘플 보기</button>
+                                </li>
+                                <li>📑 분기별 보안 운영 보고서 <button class="btn btn-secondary btn-xs view-sample"
+                                        data-title="운영 보고서" data-type="📑" data-i18n="btn_view_sample">샘플 보기</button>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 data-i18n="cta_oper_title">완벽한 보안 운영, 전문가에게 맡기세요</h2>
+                <p data-i18n="cta_oper_subtitle">ZeroTrust Lab의 전문 운영팀이 365일 귀사의 인프라를 지킵니다</p>
+                <div class="cta-buttons">
+                    <a href="index.html#contact" class="btn btn-primary btn-large" data-i18n="btn_oper_consult">운영 상담
+                        신청</a>
+                    <a href="tel:02-1234-5678" class="btn btn-secondary btn-large">📞 02-1234-5678</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="20" cy="20" r="18" stroke="#667eea" stroke-width="2" />
+                            <path d="M20 8L20 32M12 20L28 20" stroke="#667eea" stroke-width="2"
+                                stroke-linecap="round" />
+                            <circle cx="20" cy="20" r="4" fill="#667eea" />
+                        </svg>
+                        <span>ZeroTrust Lab</span>
+                    </div>
+                    <p data-i18n="footer_desc">ZeroTrust Lab은 금융보안을 넘어 디지털 신뢰 사회를 선도하는 제로 트러스트 아키텍처 전문 연구소입니다.</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer_services">서비스</h4>
+                    <ul>
+                        <li><a href="services-consulting.html" data-i18n="title_consulting">보안 컨설팅</a></li>
+                        <li><a href="services-implementation.html" data-i18n="title_implementation">시스템 구축</a></li>
+                        <li><a href="services-operation.html" data-i18n="title_operation">운영 지원</a></li>
+                        <li><a href="services-research.html" data-i18n="title_research">연구 개발</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer_company">회사</h4>
+                    <ul>
+                        <li><a href="index.html#about" data-i18n="nav_about">회사 소개</a></li>
+                        <li><a href="index.html#process" data-i18n="nav_process">컨설팅 프로세스</a></li>
+                        <li><a href="index.html#solutions" data-i18n="nav_solutions">솔루션</a></li>
+                        <li><a href="index.html#contact" data-i18n="nav_contact">문의하기</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer_contact">문의</h4>
+                    <ul>
+                        <li>📞 02-1234-5678</li>
+                        <li>📧 contact@zerotrustlab.com</li>
+                        <li data-i18n="footer_address">서울특별시 영등포구 여의대로 108</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="copyright">&copy; 2026 ZeroTrust Lab. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#" data-i18n="footer_privacy">개인정보처리방침</a>
+                    <a href="#" data-i18n="footer_terms">이용약관</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://fonts.gstatic.com; img-src 'self' data:; font-src 'self' https://fonts.gstatic.com;">
+    <meta name="description" content="ZeroTrust Lab Insights - 제로 트러스트 글로벌 트렌드, 최신 뉴스 및 연구 논문">
+    <title>ZT Insights - ZeroTrust Lab</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .insights-hero {
+            padding: 160px 0 100px;
+            background: radial-gradient(circle at top right, rgba(102, 126, 234, 0.1), transparent),
+                radial-gradient(circle at bottom left, rgba(118, 75, 162, 0.1), transparent);
+            text-align: center;
+        }
+
+        .news-grid,
+        .papers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: var(--spacing-xl);
+            margin-top: var(--spacing-xl);
+        }
+
+        .insight-card {
+            background: var(--card-bg);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            padding: var(--spacing-lg);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .insight-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+            border-color: rgba(102, 126, 234, 0.3);
+        }
+
+        .insight-tag {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 50px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            background: var(--primary-gradient);
+        }
+
+        .insight-date {
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+        }
+
+        .insight-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            line-height: 1.4;
+            color: var(--text-primary);
+        }
+
+        .insight-desc {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .insight-link {
+            margin-top: auto;
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .insight-link:hover {
+            text-decoration: underline;
+        }
+
+        .section-divider {
+            height: 1px;
+            background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.1), transparent);
+            margin: 80px 0;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <nav id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🔒</span> <span data-i18n="footer_logo_text">ZeroTrust Lab</span>
+            </a>
+            <div class="lang-switcher">
+                <button class="lang-btn" data-lang="ko">KR</button>
+                <button class="lang-btn" data-lang="en">EN</button>
+                <button class="lang-btn" data-lang="jp">JP</button>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html#home" class="nav-link" data-i18n="nav_home">홈</a></li>
+                <li><a href="index.html#about" class="nav-link" data-i18n="nav_about">회사소개</a></li>
+                <li><a href="index.html#services" class="nav-link" data-i18n="nav_services">서비스</a></li>
+                <li><a href="index.html#solutions" class="nav-link" data-i18n="nav_solutions">솔루션</a></li>
+                <li><a href="insights.html" class="nav-link active" data-i18n="nav_insights">ZT Insights</a></li>
+                <li><a href="index.html#contact" class="nav-link" data-i18n="nav_contact">문의하기</a></li>
+            </ul>
+            <div class="mobile-menu-toggle" id="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="insights-hero">
+            <div class="container">
+                <span class="insight-tag" data-i18n="tag_global_trend">Global Trend</span>
+                <h1 class="page-title gradient-text" data-i18n="title_insights">ZeroTrust Insights</h1>
+                <p class="section-subtitle" data-i18n="insights_subtitle">노트북LM이 분석한 최신 제로 트러스트 글로벌 트렌드 및 학술 자료</p>
+            </div>
+        </section>
+
+        <!-- Dynamic Content Area -->
+        <section id="latest-news">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" data-i18n="news_title">Latest & Global News</h2>
+                    <p class="section-subtitle" data-i18n="news_subtitle">국내외 주요 제로 트러스트 도입 사례 및 정책 동향</p>
+                </div>
+
+                <div class="news-grid" id="news-container">
+                    <!-- News Items will be loaded here -->
+                    <div class="insight-card">
+                        <span class="insight-date">2025.11.03</span>
+                        <h3 class="insight-title" data-i18n="news_1_title">[2025 리포트] 차세대 보안 '철학'에서 '아키텍처'로 완성되는 Zero
+                            Trust</h3>
+                        <p class="insight-desc" data-i18n="news_1_desc">국가망 보안체계(N2SF)와 가이드라인 2.0이 국내 보안 산업에 미치는 영향과 실제
+                            구축 사례 분석.</p>
+                        <a href="#" class="insight-link" data-i18n="btn_view_detail">자세히 보기 ➔</a>
+                    </div>
+                    <div class="insight-card">
+                        <span class="insight-date">2025.06.30</span>
+                        <h3 class="insight-title" data-i18n="news_2_title">2025 제로 트러스트 시범사업 확대: 6개 컨소시엄 선정</h3>
+                        <p class="insight-desc" data-i18n="news_2_desc">AI 클라우드 보안, 양자내성암호화(PQC) 등 차세대 보안 기술을 융합한 도입
+                            시범사업 상세 줌인.</p>
+                        <a href="#" class="insight-link" data-i18n="btn_view_detail">자세히 보기 ➔</a>
+                    </div>
+                    <div class="insight-card">
+                        <span class="insight-date">2025.07.02</span>
+                        <h3 class="insight-title" data-i18n="news_3_title">Zero Trust in Government: 2025 Market Trends
+                        </h3>
+                        <p class="insight-desc" data-i18n="news_3_desc">미국 국방부(DoD) 로드맵과 정부 기관의 제로 트러스트 프레임워크 채택 현황 및
+                            AI의 역할.</p>
+                        <a href="#" class="insight-link" data-i18n="btn_view_detail">자세히 보기 ➔</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-divider"></div>
+
+        <section id="research-papers" style="padding-bottom: 150px;">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" data-i18n="paper_title">Research & Whitepapers</h2>
+                    <p class="section-subtitle" data-i18n="paper_subtitle">심도 있는 기술 분석 및 학술적 연구 성과</p>
+                </div>
+
+                <div class="papers-grid">
+                    <div class="insight-card">
+                        <span class="insight-tag" data-i18n="tag_research_paper">Research Paper</span>
+                        <span class="insight-date">2024.04.03</span>
+                        <h3 class="insight-title" data-i18n="paper_1_title">Redefining Security Paradigms in the Digital
+                            Age</h3>
+                        <p class="insight-desc" data-i18n="paper_1_desc">DALL-E 및 AI 기술이 결합된 커넥티드 차량 내의 신기술 적용과 제로 트러스트
+                            원칙의 실증적 연구.</p>
+                        <a href="#" class="insight-link" data-i18n="btn_read_original">원문 읽기 ➔</a>
+                    </div>
+                    <div class="insight-card">
+                        <span class="insight-tag" data-i18n="tag_whitepaper_small">Whitepaper</span>
+                        <span class="insight-date">2025.08.26</span>
+                        <h3 class="insight-title" data-i18n="paper_2_title">Benefits of ZT Architecture: 2025 Complete
+                            Guide</h3>
+                        <p class="insight-desc" data-i18n="paper_2_desc">평균 17.4%의 연성장률을 기록하는 제로 트러스트 시장 규모와 운영 효율성/비용
+                            절감 효과 분석 가이드.</p>
+                        <a href="#" class="insight-link" data-i18n="btn_read_original">원문 읽기 ➔</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <a href="index.html" class="logo" style="margin-bottom: 20px; display: inline-block;">
+                        <span class="logo-icon">🔒</span> <span data-i18n="footer_logo_text">ZeroTrust Lab</span>
+                    </a>
+                    <p data-i18n="footer_desc">ZeroTrust Lab은 금융보안을 넘어 디지털 신뢰 사회를 선도하는 제로 트러스트 아키텍처 전문 연구소입니다.</p>
+                </div>
+                <div class="footer-links">
+                    <h4 data-i18n="footer_services">Services</h4>
+                    <ul>
+                        <li><a href="services-consulting.html" data-i18n="title_consulting">보안 컨설팅</a></li>
+                        <li><a href="services-implementation.html" data-i18n="title_implementation">시스템 구축</a></li>
+                        <li><a href="services-operation.html" data-i18n="title_operation">운영 지원</a></li>
+                        <li><a href="services-research.html" data-i18n="title_research">연구 개발</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4 data-i18n="footer_company">Company</h4>
+                    <ul>
+                        <li><a href="index.html#about" data-i18n="nav_about">회사소개</a></li>
+                        <li><a href="insights.html" data-i18n="nav_insights">ZT Insights</a></li>
+                        <li><a href="index.html#contact" data-i18n="nav_contact">문의하기</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4 data-i18n="footer_contact">Contact</h4>
+                    <ul>
+                        <li data-i18n="footer_address">서울특별시 영등포구 여의대로 108</li>
+                        <li>02-1234-5678</li>
+                        <li>contact@zerotrustlab.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="copyright">&copy; 2026 ZeroTrust Lab. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

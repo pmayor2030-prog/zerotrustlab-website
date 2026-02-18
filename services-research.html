@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="description" content="ZeroTrust Lab 연구 개발 서비스 - 제로 트러스트 신기술 연구, 글로벌 보안 트렌드 분석 및 가이드라인 개발">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="theme-color" content="#0a0e27">
+    <title>연구 개발 서비스 - ZeroTrust Lab</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="20" cy="20" r="18" stroke="url(#gradient1)" stroke-width="2" />
+                    <path d="M20 8L20 32M12 20L28 20" stroke="url(#gradient1)" stroke-width="2"
+                        stroke-linecap="round" />
+                    <circle cx="20" cy="20" r="4" fill="url(#gradient1)" />
+                    <defs>
+                        <linearGradient id="gradient1" x1="0" y1="0" x2="40" y2="40">
+                            <stop offset="0%" stop-color="#667eea" />
+                            <stop offset="100%" stop-color="#764ba2" />
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span class="logo-text">ZeroTrust Lab</span>
+            </a>
+            <div class="lang-switcher">
+                <button class="lang-btn" data-lang="ko">KR</button>
+                <button class="lang-btn" data-lang="en">EN</button>
+                <button class="lang-btn" data-lang="jp">JP</button>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html#home" class="nav-link" data-i18n="nav_home">홈</a></li>
+                <li><a href="index.html#about" class="nav-link" data-i18n="nav_about">회사소개</a></li>
+                <li><a href="index.html#services" class="nav-link active" data-i18n="nav_services">서비스</a></li>
+                <li><a href="index.html#solutions" class="nav-link" data-i18n="nav_solutions">솔루션</a></li>
+                <li><a href="insights.html" class="nav-link" data-i18n="nav_insights">ZT Insights</a></li>
+                <li><a href="index.html#contact" class="nav-link" data-i18n="nav_contact">문의하기</a></li>
+            </ul>
+            <button class="mobile-menu-toggle" id="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Service Hero -->
+    <section class="service-hero">
+        <div class="hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+        </div>
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">홈</a> / <a href="index.html#services">서비스</a> / <span>연구 개발</span>
+            </div>
+            <h1 class="page-title" data-i18n="title_research">연구 개발 서비스</h1>
+            <p class="page-subtitle" data-i18n="research_subtitle">글로벌 선도 기술 연구와 금융권 최적화 가이드라인 개발</p>
+        </div>
+    </section>
+
+    <!-- Service Overview -->
+    <section class="service-overview">
+        <div class="container">
+            <div class="overview-grid">
+                <div class="overview-content">
+                    <h2 data-i18n="research_overview_title">보안의 미래를 설계하는 제로 트러스트 연구소</h2>
+                    <p class="lead" data-i18n="res_overview_lead">급변하는 보안 위협 환경에서 금융회사가 가장 앞선 보안 태세를 유지할 수 있도록 글로벌 신기술을
+                        연구하고 혁신적인 솔루션을 개발합니다.</p>
+                    <p data-i18n="res_overview_p1">ZeroTrust Lab의 R&D 본부는 단순한 이론 연구를 넘어 실제 금융 인프라에서 검증 가능한 기술적 구현 방안을
+                        제시합니다. NIST, CISA 등 글로벌 기준과
+                        금융보안원의 로컬 기준을 융합한 최상의 보안 표준을 제안합니다.</p>
+                    <p data-i18n="res_overview_p2">우리는 AI 기반 위협 탐지, 양자 내성 암호화, 블록체인 기반 신원 인증 등 차세대 제로 트러스트 기술을 선제적으로
+                        연구하여 고객의 비즈니스를 보호합니다.</p>
+                </div>
+                <div class="overview-stats">
+                    <div class="stat-box">
+                        <div class="stat-value">50+</div>
+                        <div class="stat-label" data-i18n="stat_whitepapers">발행 백서</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-value">12개</div>
+                        <div class="stat-label" data-i18n="stat_patents">보유 특허</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-value">Top 1%</div>
+                        <div class="stat-label" data-i18n="stat_res_experts">전문 연구 인력</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-value">100%</div>
+                        <div class="stat-label" data-i18n="stat_res_compliance">금융 규제 적합성</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Areas -->
+    <section class="why-zerotrust">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="label_res_areas">핵심 연구 영역</h2>
+                <p class="section-subtitle" data-i18n="subtitle_res_areas">미래 보안 경쟁력을 위한 전략적 기술 확보</p>
+            </div>
+            <div class="reasons-grid">
+                <div class="reason-card">
+                    <div class="reason-icon">🧪</div>
+                    <h3 data-i18n="res_area1_title">신기술 기술 검증 (PoC)</h3>
+                    <p data-i18n="res_area1_desc">글로벌 보안 벤더의 최신 솔루션을 금융 환경에서 테스트하고 최적의 조합을 찾아내어 기술 검증 보고서를 발행합니다.</p>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon">📰</div>
+                    <h3 data-i18n="res_area2_title">글로벌 트렌드 분석</h3>
+                    <p data-i18n="res_area2_desc">매 분기별 글로벌 제로 트러스트 도입 동향과 최신 침해 사고 패턴을 분석하여 고객에게 정기 브리핑을 제공합니다.</p>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon">🔧</div>
+                    <h3 data-i18n="res_area3_title">오픈소스/자동화 도구 개발</h3>
+                    <p data-i18n="res_area3_desc">보안 운영의 효율성을 높이기 위한 맞춤형 자동화 스크립트와 오픈소스 기반 보안 도구를 독자 개발합니다.</p>
+                </div>
+                <div class="reason-card">
+                    <div class="reason-icon">📝</div>
+                    <h3 data-i18n="res_area4_title">가이드라인 및 표준 수립</h3>
+                    <p data-i18n="res_area4_desc">금융권의 특성을 반영한 제로 트러스트 아키텍처 설계 지침과 운영 가이드라인을 작성하여 표준화를 선도합니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deliverables -->
+    <section class="consulting-services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-i18n="label_res_results">연구 성과물</h2>
+                <p class="section-subtitle" data-i18n="subtitle_res_results">ZeroTrust Lab이 제공하는 전문 지식 자산</p>
+            </div>
+
+            <div class="service-detail-section">
+                <div class="service-step">
+                    <div class="step-header">
+                        <div class="step-badge">Category 1</div>
+                        <h3 data-i18n="res_cat1_title">기술 백서 및 리서치</h3>
+                    </div>
+                    <div class="step-content">
+                        <div class="deliverables">
+                            <h4 data-i18n="label_major_activities">주요 산출물</h4>
+                            <ul>
+                                <li>📘 글로벌 위협 동향 연간 보고서 <button class="btn btn-secondary btn-xs view-sample"
+                                        data-title="연간 위협 보고서" data-type="📘" data-i18n="btn_view_sample">샘플 보기</button>
+                                </li>
+                                <li>📑 제로 트러스트 도입 성공 사례집 <button class="btn btn-secondary btn-xs view-sample"
+                                        data-title="성공 사례집" data-type="📑" data-i18n="btn_view_sample">샘플 보기</button>
+                                </li>
+                                <li>📊 기술 벤치마킹 비교 분석서 <button class="btn btn-secondary btn-xs view-sample"
+                                        data-title="기술 비교 분석서" data-type="📊" data-i18n="btn_view_sample">샘플 보기</button>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-step">
+                    <div class="step-header">
+                        <div class="step-badge">Category 2</div>
+                        <h3 data-i18n="res_cat2_title">구현 가이드라인</h3>
+                    </div>
+                    <div class="step-content">
+                        <div class="deliverables">
+                            <h4 data-i18n="label_major_activities">주요 산출물</h4>
+                            <ul>
+                                <li>📐 참조 아키텍처 가이드 (Blueprint) <button class="btn btn-secondary btn-xs view-sample"
+                                        data-title="아키텍처 설계 가이드" data-type="📐" data-i18n="btn_view_sample">샘플
+                                        보기</button></li>
+                                <li>📜 보안 규제 대응 매핑 가이드 <button class="btn btn-secondary btn-xs view-sample"
+                                        data-title="규제 대응 가이드" data-type="📜" data-i18n="btn_view_sample">샘플 보기</button>
+                                </li>
+                                <li>🏗️ 솔루션 도입 및 설정 체크리스트 <button class="btn btn-secondary btn-xs view-sample"
+                                        data-title="도입 체크리스트" data-type="🏗️" data-i18n="btn_view_sample">샘플 보기</button>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 data-i18n="cta_res_title">신기술 도입이 고민되시나요?</h2>
+                <p data-i18n="cta_res_subtitle">ZeroTrust Lab의 연구 데이터와 전문가 인사이트를 통해 명확한 해답을 찾으세요</p>
+                <div class="cta-buttons">
+                    <a href="index.html#contact" class="btn btn-primary btn-large" data-i18n="btn_res_consult">리서치 상담
+                        신청</a>
+                    <a href="mailto:research@zerotrustlab.com" class="btn btn-secondary btn-large"
+                        data-i18n="footer_contact">📧 이메일 문의</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="20" cy="20" r="18" stroke="#667eea" stroke-width="2" />
+                            <path d="M20 8L20 32M12 20L28 20" stroke="#667eea" stroke-width="2"
+                                stroke-linecap="round" />
+                            <circle cx="20" cy="20" r="4" fill="#667eea" />
+                        </svg>
+                        <span>ZeroTrust Lab</span>
+                    </div>
+                    <p data-i18n="footer_desc">ZeroTrust Lab은 금융보안을 넘어 디지털 신뢰 사회를 선도하는 제로 트러스트 아키텍처 전문 연구소입니다.</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer_services">서비스</h4>
+                    <ul>
+                        <li><a href="services-consulting.html" data-i18n="title_consulting">보안 컨설팅</a></li>
+                        <li><a href="services-implementation.html" data-i18n="title_implementation">시스템 구축</a></li>
+                        <li><a href="services-operation.html" data-i18n="title_operation">운영 지원</a></li>
+                        <li><a href="services-research.html" data-i18n="title_research">연구 개발</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer_company">회사</h4>
+                    <ul>
+                        <li><a href="index.html#about" data-i18n="nav_about">회사 소개</a></li>
+                        <li><a href="index.html#process" data-i18n="nav_process">컨설팅 프로세스</a></li>
+                        <li><a href="index.html#solutions" data-i18n="nav_solutions">솔루션</a></li>
+                        <li><a href="index.html#contact" data-i18n="nav_contact">문의하기</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-i18n="footer_contact">문의</h4>
+                    <ul>
+                        <li>📞 02-1234-5678</li>
+                        <li>📧 contact@zerotrustlab.com</li>
+                        <li data-i18n="footer_address">서울특별시 영등포구 여의대로 108</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-i18n="copyright">&copy; 2026 ZeroTrust Lab. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#" data-i18n="footer_privacy">개인정보처리방침</a>
+                    <a href="#" data-i18n="footer_terms">이용약관</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
